@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Os Super-Agentes Chegaram · INEMA.CLUB PRO</title>
+<meta content="O que muda no seu trabalho quando a IA deixa de esperar ordens. Curso em 6 aulas, sem código, para quem decide o que delegar a um agente de IA." name="description"/>
+<meta content="Os Super-Agentes Chegaram" property="og:title"/>
+<meta content="O que muda no seu trabalho quando a IA deixa de esperar ordens. 6 aulas, sem código, direto no navegador." property="og:description"/>
+<meta content="https://inematds.github.io/agi-ready/capa/capa.png" property="og:image"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root{
+    --bg:#0E0D14;--bg2:#15131d;--panel:#1a1824;--ink:#ECE6D9;--ink-soft:#C7C2D0;--muted:#948DA6;--faint:#6C6580;
+    --line:#2A2637;--line2:#37324a;--accent:#7CE0C6;--accent-ink:#0E0D14;--warm:#F2B45C;
+    --serif:"Newsreader",Georgia,serif;--sans:"Inter",system-ui,sans-serif;--mono:"Space Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 clamp(24px,5vw,60px)}
+  header.top{padding:26px 0}
+  header.top .wrap{display:flex;align-items:center;gap:10px}
+  header.top .mark{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--accent);text-decoration:none;font-weight:700}
+  header.top .pro{background:var(--accent);color:var(--accent-ink);border-radius:4px;padding:2px 6px;font-size:9.5px;font-weight:700;letter-spacing:.1em;text-decoration:none;margin-left:8px}
+  header.top .course{color:var(--muted);font-size:12px;letter-spacing:.04em;border-left:1px solid var(--line2);padding-left:10px;margin-left:2px;font-family:var(--mono)}
+  .hero{position:relative;padding:10vh 0 9vh;border-bottom:1px solid var(--line);overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;z-index:0;background:radial-gradient(55% 48% at 80% 20%,rgba(124,224,198,.14),transparent 60%),radial-gradient(40% 40% at 8% 95%,rgba(242,180,92,.08),transparent 60%),radial-gradient(90% 90% at 50% 40%,var(--bg2),var(--bg) 72%)}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:center}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:0 0 18px}
+  h1{font-family:var(--serif);font-weight:500;font-size:clamp(36px,6vw,64px);line-height:1.05;letter-spacing:-.02em;margin:0 0 22px;max-width:18ch}
+  h1 em{font-style:italic;color:var(--accent)}
+  .lead{font-family:var(--serif);font-size:clamp(18px,2vw,22px);line-height:1.55;color:var(--ink-soft);max-width:46ch;margin:0 0 34px}
+  .cta{display:inline-block;font-family:var(--mono);font-size:13px;letter-spacing:.06em;background:var(--accent);color:var(--accent-ink);text-decoration:none;border-radius:99px;padding:15px 26px;font-weight:700}
+  .cta:hover{opacity:.92}
+  .sub{color:var(--muted);font-size:13.5px;margin-top:14px;font-family:var(--mono)}
+  .herofig svg{width:100%;height:auto;display:block}
+  @keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  .herofig{animation:drift 6s ease-in-out infinite}
+
+  section{padding:8vh 0}
+  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+  h2{font-family:var(--serif);font-weight:500;font-size:clamp(26px,3.6vw,36px);margin:0 0 28px}
+
+  .resultados{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .resultado{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:22px 24px}
+  .resultado p{margin:0;font-size:15px;color:var(--ink-soft);line-height:1.55}
+  .resultado p b{color:var(--ink)}
+
+  .aulas{display:grid;gap:14px}
+  .au{display:grid;grid-template-columns:52px 1fr auto;gap:18px;align-items:center;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+  .au .num{font-family:var(--serif);font-size:26px;color:var(--accent);text-align:center}
+  .au h3{font-family:var(--serif);font-weight:500;font-size:19px;margin:0 0 4px}
+  .au p{margin:0;color:var(--muted);font-size:14px}
+  .au .meta{font-family:var(--mono);font-size:11px;color:var(--accent);white-space:nowrap;text-align:right}
+  .au:hover{border-color:var(--accent)}
+
+  .fonte{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:22px 24px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+  .fonte p{margin:0;color:var(--ink-soft);font-size:15px;line-height:1.55}
+  .fonte a.btn{font-family:var(--mono);font-size:12px;border:1px solid var(--line2);border-radius:99px;padding:10px 16px;text-decoration:none;color:var(--ink);white-space:nowrap}
+  .fonte a.btn:hover{border-color:var(--accent)}
+
+  .publico{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .publico .col{background:var(--panel);padding:22px 24px}
+  .publico .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 12px}
+  .publico .col.sim .lbl{color:var(--accent)}
+  .publico .col.nao .lbl{color:var(--muted)}
+  .publico ul{margin:0;padding:0;list-style:none}
+  .publico li{position:relative;padding-left:20px;margin:0 0 10px;color:var(--ink-soft);font-size:14.5px;line-height:1.5}
+  .publico li::before{content:"—";position:absolute;left:0;color:var(--faint)}
+
+  footer{border-top:1px solid var(--line);padding:6vh 0 8vh;color:var(--faint);text-align:center;font-family:var(--serif);font-style:italic}
+
+  @media(max-width:820px){ .hero .wrap{grid-template-columns:1fr} .herofig{max-width:260px} }
+  @media(max-width:720px){ .publico{grid-template-columns:1fr} .fonte{grid-template-columns:1fr} .au{grid-template-columns:44px 1fr} .au .meta{grid-column:2;text-align:left} }
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<link href="https://inematds.github.io/agi-ready/landing.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/agi-ready/en/landing.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/agi-ready/es/landing.html" hreflang="es" rel="alternate"/></head>
+<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="./landing.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/landing.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/landing.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<header class="top"><div class="wrap">
+<a class="mark" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<span class="course">Os Super-Agentes Chegaram</span>
+</div></header>
+<section class="hero"><div class="wrap">
+<div>
+<p class="kicker">IA para o seu trabalho · agentes autônomos</p>
+<h1>Os Super-Agentes <em>Chegaram</em></h1>
+<p class="lead">O que muda no seu trabalho quando a IA deixa de esperar ordens. Em 6 aulas você decide o que entrega a um agente, o que ele pode decidir sozinho e quem responde por ele. Sem código, no seu tempo, direto no navegador.</p>
+<a class="cta" href="curso.html#trilha">começar agora →</a>
+<p class="sub">~20 min por aula · sem instalar nada · funciona no celular e no computador</p>
+</div>
+<!-- metáfora: a carta de delegação sobre a mesa, com as chaves em cima -->
+<div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
+<ellipse cx="150" cy="214" fill="#000" opacity=".28" rx="120" ry="10"></ellipse>
+<rect fill="#1a1824" height="58" rx="6" stroke="#948DA6" stroke-width="2" width="232" x="34" y="150"></rect>
+<rect fill="#37324a" height="8" rx="3" width="232" x="34" y="150"></rect>
+<g transform="rotate(-6 150 120)">
+<rect fill="#ECE6D9" height="118" opacity=".95" rx="3" width="144" x="78" y="60"></rect>
+<path d="M96 84 h84 M96 98 h108 M96 112 h96 M96 126 h104 M96 140 h70" opacity=".55" stroke="#0E0D14" stroke-linecap="round" stroke-width="2.2"></path>
+<path d="M96 158 h40" stroke="#7CE0C6" stroke-linecap="round" stroke-width="3"></path>
+<path d="M150 158 q10 -12 22 0 t22 0" fill="none" opacity=".7" stroke="#0E0D14" stroke-width="2"></path>
+</g>
+<g transform="translate(184 128)">
+<circle cx="0" cy="0" r="16" stroke="#F2B45C" stroke-width="5"></circle>
+<path d="M14 8 l26 22 l-6 6 l-6 -6 l-5 5 l-6 -6" stroke="#F2B45C" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"></path>
+<circle cx="0" cy="0" fill="#0E0D14" r="5"></circle>
+</g>
+<path d="M52 60 h22 M52 72 h14" opacity=".5" stroke="#948DA6" stroke-linecap="round" stroke-width="2"></path>
+<circle cx="246" cy="52" fill="#7CE0C6" r="3"></circle>
+<circle cx="262" cy="70" fill="#7CE0C6" opacity=".6" r="2"></circle>
+</svg></div>
+</div></section>
+<section><div class="wrap">
+<p class="eyebrow">O que você sai sabendo fazer</p>
+<h2>Resultado, não teoria</h2>
+<div class="resultados">
+<div class="resultado"><p><b>Separar tarefa de responsabilidade.</b> Olhar a sua lista de pedidos à IA e apontar o que é receita e o que um agente resolve sozinho.</p></div>
+<div class="resultado"><p><b>Escrever uma delegação de verdade.</b> Objetivo, contexto, limites, ponto de aprovação e critério de bem feito, testados num chat de IA.</p></div>
+<div class="resultado"><p><b>Decidir os níveis de confiança.</b> Em quais decisões o agente age sozinho, em quais avisa, em quais só age com você, e quem responde em cada linha.</p></div>
+<div class="resultado"><p><b>Assinar a carta de delegação.</b> As seis perguntas respondidas e um ensaio feito antes de entregar qualquer coisa de verdade.</p></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<p class="eyebrow">Para quem é</p>
+<h2>Feito para quem decide, não para quem programa</h2>
+<div class="publico">
+<div class="col sim">
+<p class="lbl">é para você se</p>
+<ul>
+<li>Você é gestora de RH, dona de um pequeno negócio de serviços, coordenador de marketing ou gerente de atendimento, e já usa um chat de IA no dia a dia.</li>
+<li>Você ouviu que "a AGI chegou" e quer saber o que isso muda na sua mesa, não na dos laboratórios.</li>
+<li>Você tem pouco tempo, nenhuma base técnica, e prefere sair com algo escrito e testado.</li>
+</ul>
+</div>
+<div class="col nao">
+<p class="lbl">não é para você se</p>
+<ul>
+<li>Você quer construir agentes com código, integrações e automações técnicas.</li>
+<li>Você busca uma resenha do GPT-6 Astra ou uma comparação de modelos.</li>
+<li>Você quer um curso com vídeo-aula tradicional.</li>
+</ul>
+</div>
+</div>
+</div></section>
+<section><div class="wrap">
+<p class="eyebrow">Trilha</p>
+<h2>Uma aula por bloco do vídeo</h2>
+<div class="aulas">
+<a class="au" href="curso.html#aula-1">
+<div class="num">1</div>
+<div><h3>A IA parou de esperar ordens</h3><p>Saia separando, na sua própria lista de pedidos à IA, tarefa com receita de problema que um agente resolve sozinho.</p></div>
+<div class="meta">20 min</div>
+</a>
+<a class="au" href="curso.html#aula-2">
+<div class="num">2</div>
+<div><h3>Super-agente não é chatbot melhorado</h3><p>Saia apontando os quatro sinais que tornam uma responsabilidade sua entregável a um agente persistente.</p></div>
+<div class="meta">22 min</div>
+</a>
+<a class="au" href="curso.html#aula-3">
+<div class="num">3</div>
+<div><h3>Delegue uma responsabilidade, não uma tarefa</h3><p>Saia com a delegação escrita num chat de IA, com as cinco peças, e um plano devolvido antes de qualquer ação.</p></div>
+<div class="meta">25 min</div>
+</a>
+<a class="au" href="curso.html#aula-4">
+<div class="num">4</div>
+<div><h3>Confiança é uma curva: o que o agente decide sozinho</h3><p>Saia com as decisões separadas em três níveis e um dono com nome em cada linha.</p></div>
+<div class="meta">22 min</div>
+</a>
+<a class="au" href="curso.html#aula-5">
+<div class="num">5</div>
+<div><h3>Gerente de agentes: o que sobe de valor</h3><p>Saia com o seu papel escrito em três frases e a primeira habilidade a treinar em 30 dias.</p></div>
+<div class="meta">20 min</div>
+</a>
+<a class="au" href="curso.html#aula-6">
+<div class="num">6</div>
+<div><h3>A decisão: quanto você entrega a um agente</h3><p>Saia com a carta de delegação de uma página, as seis perguntas respondidas e um ensaio feito num chat.</p></div>
+<div class="meta">25 min</div>
+</a>
+</div>
+<p style="margin-top:28px"><a class="cta" href="curso.html#trilha">ver a trilha completa →</a></p>
+</div></section>
+<section><div class="wrap">
+<p class="eyebrow">Fonte</p>
+<h2>De onde vem este curso</h2>
+<div class="fonte">
+<p>O conteúdo parte do vídeo "A AGI chegou", sobre o lançamento do GPT-6 Astra e a chegada dos super-agentes: os casos de Ethan Mollick, do agente Ship Closer da Vercel, dos 41 documentos financeiros conferidos numa rodada e do estúdio que passou a testar 10 ideias antes de escolher uma. Os 89 tópicos do vídeo foram condensados em 6 blocos, e cada bloco virou uma aula com prática no seu próprio trabalho.</p>
+<a class="btn" href="https://www.youtube.com/watch?v=1qGH6NwTj3o" rel="noopener" target="_blank">assistir ao vídeo original →</a>
+</div>
+</div></section>
+<footer><div class="wrap">Os Super-Agentes Chegaram · INEMA.CLUB PRO</div></footer>
+</body>
+</html>
