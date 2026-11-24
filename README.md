@@ -1,4 +1,4 @@
-﻿# Os Super-Agentes Chegaram
+# Os Super-Agentes Chegaram
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -7,10 +7,10 @@
 
 
 **O que muda no seu trabalho quando a IA deixa de esperar ordens.**
-Curso INEMA.CLUB PRO no formato v5 (pÃ¡gina Ãºnica, dark editorial, pÃºblico 40+ leigo), em 6 aulas, a partir do vÃ­deo
+Curso ARCKHÉ AI PRO no formato v5 (pÃ¡gina Ãºnica, dark editorial, pÃºblico 40+ leigo), em 6 aulas, a partir do vÃ­deo
 ["A AGI chegou"](https://www.youtube.com/watch?v=1qGH6NwTj3o) sobre o lanÃ§amento do GPT-6 Astra e a chegada dos super-agentes.
 
-- PÃ¡gina: https://inematds.github.io/agi-ready/
+- PÃ¡gina: https://linnoff88-dev.github.io/
 - Landing: `landing.html` Â· Curso: `curso.html` (trilha + 6 aulas como views, roteamento por hash)
 - Capa: `capa/capa.png`
 
@@ -28,7 +28,7 @@ Curso INEMA.CLUB PRO no formato v5 (pÃ¡gina Ãºnica, dark editorial, pÃºbli
 Tudo self-contained: `curso.html` + `assets/aula.css` + `assets/curso.js`. Abre em `file://`, sem build, sem backend.
 Progresso, cartÃµes de revisÃ£o, grifos e preferÃªncias ficam no `localStorage` do navegador (chave `agiready-v5`).
 
-Formato: skill `formato-curso-v5` (INEMA).
+Formato: skill `formato-curso-v5` (ARCKHÉ).
 
 ---
 
