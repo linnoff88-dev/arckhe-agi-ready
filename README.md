@@ -7,28 +7,28 @@
 
 
 **O que muda no seu trabalho quando a IA deixa de esperar ordens.**
-Curso ARCKHÉ AI PRO no formato v5 (pÃ¡gina Ãºnica, dark editorial, pÃºblico 40+ leigo), em 6 aulas, a partir do vÃ­deo
-["A AGI chegou"](https://www.youtube.com/watch?v=1qGH6NwTj3o) sobre o lanÃ§amento do GPT-6 Astra e a chegada dos super-agentes.
+Curso ARCKHê AI PRO no formato v5 (pêÂ¡gina êÂºnica, dark editorial, pêÂºblico 40+ leigo), em 6 aulas, a partir do vêÂ­deo
+["A AGI chegou"](https://www.youtube.com/watch?v=1qGH6NwTj3o) sobre o lanêÂ§amento do GPT-6 Astra e a chegada dos super-agentes.
 
-- PÃ¡gina: https://linnoff88-dev.github.io/
-- Landing: `landing.html` Â· Curso: `curso.html` (trilha + 6 aulas como views, roteamento por hash)
+- PêÂ¡gina: https://linnoff88-dev.github.io/
+- Landing: `landing.html` êÂ· Curso: `curso.html` (trilha + 6 aulas como views, roteamento por hash)
 - Capa: `capa/capa.png`
 
-## As 6 aulas (uma por bloco do vÃ­deo)
+## As 6 aulas (uma por bloco do vêÂ­deo)
 
-1. **A IA parou de esperar ordens** â€” AGI e autonomia
-2. **Super-agente nÃ£o Ã© chatbot melhorado** â€” super-agentes persistentes
-3. **Delegue uma responsabilidade, nÃ£o uma tarefa** â€” o novo trabalho (prÃ¡tica num chat de IA)
-4. **ConfianÃ§a Ã© uma curva: o que o agente decide sozinho** â€” confianÃ§a e controle
-5. **Gerente de agentes: o que sobe de valor** â€” novas competÃªncias humanas
-6. **A decisÃ£o: quanto vocÃª entrega a um agente** â€” a prÃ³xima fase (carta de delegaÃ§Ã£o + ensaio)
+1. **A IA parou de esperar ordens** ê¢â¬â AGI e autonomia
+2. **Super-agente nêÂ£o êÂ© chatbot melhorado** ê¢â¬â super-agentes persistentes
+3. **Delegue uma responsabilidade, nêÂ£o uma tarefa** ê¢â¬â o novo trabalho (prêÂ¡tica num chat de IA)
+4. **ConfianêÂ§a êÂ© uma curva: o que o agente decide sozinho** ê¢â¬â confianêÂ§a e controle
+5. **Gerente de agentes: o que sobe de valor** ê¢â¬â novas competêÂªncias humanas
+6. **A decisêÂ£o: quanto vocêÂª entrega a um agente** ê¢â¬â a prêÂ³xima fase (carta de delegaêÂ§êÂ£o + ensaio)
 
 ## Como funciona
 
 Tudo self-contained: `curso.html` + `assets/aula.css` + `assets/curso.js`. Abre em `file://`, sem build, sem backend.
-Progresso, cartÃµes de revisÃ£o, grifos e preferÃªncias ficam no `localStorage` do navegador (chave `agiready-v5`).
+Progresso, cartêÂµes de revisêÂ£o, grifos e preferêÂªncias ficam no `localStorage` do navegador (chave `agiready-v5`).
 
-Formato: skill `formato-curso-v5` (ARCKHÉ).
+Formato: skill `formato-curso-v5` (ARCKHê).
 
 ---
 
