@@ -1,38 +1,25 @@
 # Os Super-Agentes Chegaram
 
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
-
-
 **O que muda no seu trabalho quando a IA deixa de esperar ordens.**
-Curso ARCKHê AI PRO no formato v5 (pêÂ¡gina êÂºnica, dark editorial, pêÂºblico 40+ leigo), em 6 aulas, a partir do vêÂ­deo
-["A AGI chegou"](https://www.youtube.com/watch?v=1qGH6NwTj3o) sobre o lanêÂ§amento do GPT-6 Astra e a chegada dos super-agentes.
+Curso ARCKHÉ AI no formato v5 (página única, dark editorial, público 40+ leigo), em 6 aulas, a partir do vídeo
+["A AGI chegou"](https://www.youtube.com/watch?v=1qGH6NwTj3o) sobre o lançamento do GPT-6 Astra e a chegada dos super-agentes.
 
-- PêÂ¡gina: https://linnoff88-dev.github.io/
-- Landing: `landing.html` êÂ· Curso: `curso.html` (trilha + 6 aulas como views, roteamento por hash)
+- Página: https://linnoff88-dev.github.io/arckhe-agi-ready/
+- Landing: `landing.html` · Curso: `curso.html` (trilha + 6 aulas como views, roteamento por hash)
 - Capa: `capa/capa.png`
 
-## As 6 aulas (uma por bloco do vêÂ­deo)
+## As 6 aulas (uma por bloco do vídeo)
 
-1. **A IA parou de esperar ordens** ê¢â¬â AGI e autonomia
-2. **Super-agente nêÂ£o êÂ© chatbot melhorado** ê¢â¬â super-agentes persistentes
-3. **Delegue uma responsabilidade, nêÂ£o uma tarefa** ê¢â¬â o novo trabalho (prêÂ¡tica num chat de IA)
-4. **ConfianêÂ§a êÂ© uma curva: o que o agente decide sozinho** ê¢â¬â confianêÂ§a e controle
-5. **Gerente de agentes: o que sobe de valor** ê¢â¬â novas competêÂªncias humanas
-6. **A decisêÂ£o: quanto vocêÂª entrega a um agente** ê¢â¬â a prêÂ³xima fase (carta de delegaêÂ§êÂ£o + ensaio)
+1. **A IA parou de esperar ordens** — AGI e autonomia
+2. **Super-agente não é chatbot melhorado** — super-agentes persistentes
+3. **Delegue uma responsabilidade, não uma tarefa** — o novo trabalho (prática num chat de IA)
+4. **Confiança é uma curva: o que o agente decide sozinho** — confiança e controle
+5. **Gerente de agentes: o que sobe de valor** — novas competências humanas
+6. **A decisão: quanto você entrega a um agente** — a próxima fase (carta de delegação + ensaio)
 
 ## Como funciona
 
 Tudo self-contained: `curso.html` + `assets/aula.css` + `assets/curso.js`. Abre em `file://`, sem build, sem backend.
-Progresso, cartêÂµes de revisêÂ£o, grifos e preferêÂªncias ficam no `localStorage` do navegador (chave `agiready-v5`).
+Progresso, cartões de revisão, grifos e preferências ficam no `localStorage` do navegador (chave `agiready-v5`).
 
-Formato: skill `formato-curso-v5` (ARCKHê).
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+Formato: skill `formato-curso-v5` (ARCKHÉ AI).
